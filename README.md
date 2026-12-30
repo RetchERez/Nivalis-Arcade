@@ -6,6 +6,10 @@ Six playable arcade cabinets for apartments and venues in Nivalis Nights
 
 **[Download v2.2](https://github.com/RetchERez/Nivalis-Arcade/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/nivalisnights/mods/30) · [Legal notice](LEGAL.md)
 
+![Nivalis Arcade screenshot 1](images/screenshot-1.jpg)
+
+![Nivalis Arcade screenshot 2](images/screenshot-2.jpg)
+
 You need your own copy of Nivalis Nights. The game is not included.
 
 ---
